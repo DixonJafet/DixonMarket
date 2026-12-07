@@ -10,7 +10,19 @@ MarketDixon combines a React storefront with a .NET API and SQL Server database.
 
 The project also explores personalized shopping: purchase history informs product recommendations and individual offers, while a shared recommendation model learns from checkout patterns across the store.
 
+---  
+
+
+## Live demo
+
+    [Market Website](https://dixonmarket.vercel.app/)
+
+   **Username**: Maria 
+   **Password**: th0t1EbxiHKT5CTSBxSMqGYY
+
 ---
+
+
 
 ## 💻 Tech Stack
 
@@ -76,5 +88,3 @@ Offer prices and model versions are stored so the price shown by the storefront 
 - Payments are **simulated**; the project does not process real payment details or charge a payment method.
 
 ---
-
-🧠 *Developed by Jafet Dixon*
