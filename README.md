@@ -15,7 +15,7 @@ The project also explores personalized shopping: purchase history informs produc
 
 ## Live demo
 
-    [Market Website](https://dixonmarket.vercel.app/)
+[Market Website](https://dixonmarket.vercel.app/)
 
    **Username**: Maria 
    **Password**: th0t1EbxiHKT5CTSBxSMqGYY
